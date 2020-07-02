@@ -16,4 +16,4 @@
 - 장바구니에서 옵션 변경이 안된다.
 
 ##### 프로토타입 이미지
-https://user-images.githubusercontent.com/24838124/86308247-9f59ee80-bc53-11ea-9440-013825dfa33d.jpeg
+![https://user-images.githubusercontent.com/24838124/86308247-9f59ee80-bc53-11ea-9440-013825dfa33d.jpeg]
